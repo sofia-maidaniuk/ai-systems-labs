@@ -1,0 +1,17 @@
+# Keep Excel workbooks out of Git anywhere in MKR 1, including evidence.
+*.[xX][lL][sS][xX]
+
+# Private workbooks and workspace files
+/data/
+/solution/data/
+/solution/uploads/
+/solution/outputs/
+.streamlit/secrets.toml
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Keep the reviewed synthetic regression log
+!/evidence/logs/tests.log
