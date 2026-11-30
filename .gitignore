@@ -1,11 +1,21 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python build files
+build/
+dist/
+*.egg-info/
 
 # IDE
 .idea/
 *.iml
+.vscode/
 
 # macOS
 .DS_Store
@@ -13,10 +23,29 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Local configuration
+# Local configuration and secrets
 .env
 .env.*
+!.env.example
 .streamlit/secrets.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Local AI models
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
 
 # Lab 4 demo materials
 lab4/05-local-models-demo/
+
+# MKR 1 - confidential data
+mkr1/data/
+mkr1/solution/data/
+mkr1/solution/uploads/
+mkr1/solution/outputs/
